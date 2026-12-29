@@ -1,0 +1,261 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+/* تنظیمات اولیه */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* هدر */
+.header {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  padding: 16px 82px;
+  gap: 64px;
+  z-index: 1;
+}
+
+/* لوگو */
+.logo {
+  display: block;
+  width: 116px;
+  height: 58px;
+  flex-shrink: 0;
+}
+
+/* بخش جست‌وجو و منوی ژانرها */
+.header-actions {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  height: 48px;
+  gap: 64px;
+}
+
+/* کادر جست‌وجو */
+.search-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  min-width: 250px;
+  height: 48px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+}
+
+/* متن جست‌وجو */
+.search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.search-input::placeholder {
+  color: #797979;
+  opacity: 1;
+}
+
+/* آیکون جست‌وجو */
+.search-box img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: scale-down;
+  flex-shrink: 0;
+}
+
+/* منوی ژانرها */
+.genres-button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-shrink: 0;
+  width: 116px;
+  height: 24px;
+  gap: 4px;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+/* فلش ژانرها */
+.genres-button img {
+  width: 15px;
+  height: 9px;
+}
+
+/* محل اسلایدر */
+.slider {
+  width: 100%;
+  height: 688px;
+}
+
+/* گرید فیلم‌ها */
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  padding: 40px 64px;
+}
+
+/* کارت فیلم */
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 440px;
+  padding-bottom: 16px;
+  gap: 16px;
+  background-color: #1b1b1b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* پوستر فیلم */
+.movie-poster {
+  display: block;
+  width: 100%;
+  height: 304px;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+/* بخش اطلاعات فیلم */
+.movie-info {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 104px;
+  padding: 0 20px;
+  gap: 16px;
+}
+
+/* گروه عنوان و ژانر */
+.movie-text {
+  display: flex;
+  flex-direction: column;
+  height: 52px;
+  gap: 8px;
+}
+
+/* عنوان فیلم */
+.movie-title {
+  margin: 0;
+  height: 24px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ژانر فیلم */
+.movie-genres {
+  margin: 0;
+  height: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+  color: #bcbcbc;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* بخش امتیاز و دکمه */
+.movie-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* امتیاز فیلم */
+.movie-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+  color: #bcbcbc;
+}
+
+/* آیکون ستاره */
+.movie-rating img {
+  width: 18px;
+  height: 18px;
+}
+
+/* دکمه View Info */
+.movie-bottom button {
+  width: 95px;
+  height: 36px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  background-color: #282828;
+  color: #1c97ff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: 0;
+  box-shadow: 0 6px 15px -2px rgba(16, 24, 40, 0.16);
+  white-space: nowrap;
+  cursor: pointer;
+}
+/* Footer / TMDB Credits */
+.credits {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.credits img {
+  width: 65px;
+  height: auto;
+}
+
+.credits p {
+  margin: 0;
+  color: #aaa;
+  font-size: 12px;
+}
